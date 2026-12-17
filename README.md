@@ -2,6 +2,20 @@
 
 주민 추천으로 동네 가게를 발견하고, 현장 접근성 사진과 방문 정보를 확인하며, 옆가게 쿠폰과 단골 도장으로 골목 상권을 잇는 로컬 큐레이션 웹입니다. 주 메뉴는 **발견·지도·가는 길·내 활동**입니다. 발견에서 가게 소개와 주민 추천을 읽고, 지도에서 등록된 가게의 위치와 상세 정보를 살펴봅니다. 내 활동에는 **저장한 가게·내 쿠폰·가본 가게·내 추천글·내 제보·사진 제보**가 있습니다. 현장 기록 작성은 내 활동에 모으고, 가게 상세에서는 사진과 현장 확인일을 읽거나 선택한 가게의 작성 화면으로 이동합니다. 기본 주소와 조별 공유 주소는 같은 피드로 열립니다.
 
+## 📸 화면
+
+| 메인 | 이웃 추천 발견 피드 |
+|---|---|
+| ![메인](01_main.jpg) | ![발견 피드](02_feed.jpg) |
+
+| 지도에서 가게 찾기 | 배리어프리 가는 길 (담당) |
+|---|---|
+| ![지도](03_map.jpg) | ![가는 길](04_barrier_free_route.jpg) |
+
+| 현장 기록 제보 양식 (담당) |
+|---|
+| ![제보 양식](05_report_form.jpg) |
+
 ## 기본 가게 목록과 공개 정보
 
 기본 카탈로그([worker/shops.json](worker/shops.json))는 총 **7곳**입니다.
@@ -265,20 +279,6 @@ Node.js **22.13 이상**에서 별도 외부 패키지 설치 없이 바로 실�
 - [editorial-motion.js](public/features/editorial-motion.js)와 [pages.css](public/styles/pages.css)는 스크롤 리빌과 사진 인터랙션을 담당합니다.
 - [map-explorer.js](public/features/map-explorer.js)는 지도 목록과 상세창에 가게 사진을 표시합니다. 기본 가게 사진의 출처와 촬영 시기는 [shops.json](worker/shops.json)에 있습니다.
 - [visit-tools.js](public/features/visit-tools.js)에서 가는 길의 전체 등록 가게 카드를 수정합니다. 실제 쿠폰 발급과 사용 확인은 [worker/features/coupons.js](worker/features/coupons.js)에서 처리합니다.
-
-## 📸 화면
-
-| 메인 | 이웃 추천 발견 피드 |
-|---|---|
-| ![메인](01_main.jpg) | ![발견 피드](02_feed.jpg) |
-
-| 지도에서 가게 찾기 | 배리어프리 가는 길 (담당) |
-|---|---|
-| ![지도](03_map.jpg) | ![가는 길](04_barrier_free_route.jpg) |
-
-| 현장 기록 제보 양식 (담당) |
-|---|
-| ![제보 양식](05_report_form.jpg) |
 
 ## 위치 지도
 
